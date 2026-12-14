@@ -1,5 +1,6 @@
 # Web Developer for Beginners
 
+
 A personal toolbox of **ready-to-use code snippets, cheat sheets and notes** collected while working as a web developer. Everything is small, practical and easy to copy into a real project: HTML, CSS, JavaScript, jQuery, PHP, Python, WordPress, MySQL and cPanel.
 
 If you are starting out in web development, browse the folders below, grab what you need and adapt it.
